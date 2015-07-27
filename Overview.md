@@ -1,4 +1,3 @@
-```ruby
 #!/usr/bin/env ruby
 
 # First, we define a namespace for our app.  You *could*
@@ -26,7 +25,9 @@ module MyApp
     # A description is longer than a summary.  Like summaries,
     # descriptions are also used in helptext.
     description %q( This program is a demonstration of Ruby on Bales, a
-command-line application framework that combines simplicity, ease-of-use, functionality, ergonomics, and all those other buzzwords that Ruby hackers like to use when describing their own things. )
+command-line application framework that combines simplicity, ease-of-use,
+functionality, ergonomics, and all those other buzzwords that Ruby hackers
+like to use when describing their own things. )
 
     # Now we'll define our action.  Not that this is a very exciting
     # action, but it's good enough for now.
@@ -121,4 +122,3 @@ end
 # details on that can be found in the RDoc-generated documentation.
 #
 # You can mix and match these styles to your heart's content.  Have fun!
-```

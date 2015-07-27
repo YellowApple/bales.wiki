@@ -1,3 +1,4 @@
+```ruby
 #!/usr/bin/env ruby
 
 # First, we define a namespace for our app.  You *could*
@@ -122,3 +123,4 @@ end
 # details on that can be found in the RDoc-generated documentation.
 #
 # You can mix and match these styles to your heart's content.  Have fun!
+```
